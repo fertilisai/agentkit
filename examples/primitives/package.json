@@ -1,0 +1,20 @@
+{
+  "name": "@agentkit-examples/primitives",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "chain": "npx tsx src/chain-example.ts",
+    "router": "npx tsx src/router-example.ts",
+    "parallel": "npx tsx src/parallel-example.ts",
+    "orchestrate": "npx tsx src/orchestrate-example.ts",
+    "all": "npm run chain && npm run router && npm run parallel && npm run orchestrate"
+  },
+  "dependencies": {
+    "@agentkit/core": "workspace:*"
+  },
+  "devDependencies": {
+    "tsx": "^4.7.0",
+    "typescript": "^5.3.0"
+  }
+}
